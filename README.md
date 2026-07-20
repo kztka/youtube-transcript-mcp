@@ -69,3 +69,7 @@ npm start        # ビルド済みサーバーを起動
 
 - [`@modelcontextprotocol/sdk`](https://www.npmjs.com/package/@modelcontextprotocol/sdk)
 - [`zod`](https://www.npmjs.com/package/zod)
+
+## 関連ドキュメント
+
+- [構造図(クラス図・関数リファレンス・シーケンス図)](https://claude.ai/code/artifact/b2542e21-53f4-41ea-9e85-c341eb3734e9)
